@@ -41,7 +41,22 @@ O modelo dialoga com:
 - Sistemas Complexos, Teoria da Resiliência e Cibernética
 - Teoria do Território Tensional (TTT)
 - Ontologia da Coexistência Operativa
+# Criar diretório
+mkdir MIA-IRBI
+cd MIA-IRBI
 
+# Criar README.md com o conteúdo que forneci
+nano README.md   # ou use qualquer editor
+
+# Inicializar git
+git init
+git add README.md
+git commit -m "Commit inicial: README com visão geral do MIA-IRBI"
+
+# Conectar ao repositório remoto (substitua SEU_USUARIO)
+git remote add origin https://github.com/SEU_USUARIO/MIA-IRBI.git
+git branch -M main
+git push -u origin main
 ## Instalação
 
 ```bash
